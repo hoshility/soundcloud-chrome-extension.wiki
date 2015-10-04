@@ -7,3 +7,6 @@
 
 # 先行事例
 - soundcloud-custom-player [⭐️](https://github.com/soundcloud/soundcloud-custom-player)
+
+# その他
+- soundcloud codeacademy [⭐️](https://www.codecademy.com/en/tracks/soundcloud)
