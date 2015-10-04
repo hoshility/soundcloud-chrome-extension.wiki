@@ -10,6 +10,7 @@
 - soundcloud-custom-player [⭐️](https://github.com/soundcloud/soundcloud-custom-player)
 - Angularを使ったカスタマイズしたsoundcloud player [⭐️](http://jxnblk.com/plangular/)
 - soundcloud-audio.js : soundcloudのwidgetをいい感じにカスタマイズできるようにしたやつ（シンプルで良さそう） [⭐️](https://github.com/voronianski/soundcloud-audio.js)
+- react.jsを元にしたsoundcloud player [⭐️](http://labs.voronianski.com/react-soundplayer/#ExamplePlayers)
 
 # その他
 - soundcloud codeacademy [⭐️](https://www.codecademy.com/en/tracks/soundcloud)
