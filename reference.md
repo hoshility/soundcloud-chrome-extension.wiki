@@ -4,3 +4,5 @@ SoundCloud for Developers [⭐️](https://developers.soundcloud.com/)
 # OAuth周り
 Chrome Extensionで、TwitterのOAuthを使って投稿したい時とか [⭐️](http://tohokuaiki.hateblo.jp/entry/2015/04/18/Chrome_Extension%E3%81%A7%E3%80%81Twitter%E3%81%AEOAuth%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%8A%95%E7%A8%BF%E3%81%97%E3%81%9F%E3%81%84%E6%99%82%E3%81%A8%E3%81%8B)
 
+# 先行事例
+soundcloud-custom-player [⭐️](https://github.com/soundcloud/soundcloud-custom-player)
